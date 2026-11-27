@@ -8,6 +8,7 @@ export default function ThemeToggle(){
 
 
     // ThemeToggle comp
+    // Comment for commits
 
     return <>
     <button type="button" className="theme-toggle" onClick={toggle} aria-label={label} title={label}>
